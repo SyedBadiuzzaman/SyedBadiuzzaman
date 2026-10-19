@@ -99,6 +99,23 @@ A collection of Jupyter notebooks exploring datasets and practicing analysis wor
 
 [**Explore notebooks →**](https://github.com/SyedBadiuzzaman/EDA-s)
 </td>
+<td width="50%" valign="top">
+
+#### ⚖️ PPC-PECA Lens
+**Source-grounded PPC and PECA reference**
+
+An English-language, localhost-first app that answers questions from two supplied legal PDFs. It retrieves relevant passages and verifies quoted citations before showing source filenames and physical page numbers.
+
+- Responsive introduction and chat pages; no saved conversation history
+- Local Legal-BERT embeddings and separate PPC/PECA Chroma indexes
+- Clarification and refusal paths when a question or evidence is unsuitable
+
+**Stack:** Python · FastAPI · LangGraph · ChromaDB · Sentence Transformers · OpenRouter · HTML/CSS/JavaScript
+
+**Source limit:** The PPC copy is dated 2017; the PECA copy is labeled as a bill and has OCR errors. This is a reference prototype, not a current-law source or legal advice.
+
+[**View repository →**](https://github.com/SyedBadiuzzaman/PPC_PECA_Lens) · [**See architecture →**](https://github.com/SyedBadiuzzaman/PPC_PECA_Lens/blob/main/ARCHITECTURE.md)
+</td>
 </tr>
 </table>
 
