@@ -1,147 +1,145 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=215&color=0:0B1026,50:12335A,100:06B6D4&text=SYED%20BADI-UZ-ZAMAN&fontColor=ffffff&fontSize=38&fontAlignY=40&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Applied%20Generative%20AI&descAlignY=62&descSize=15&animation=fadeIn" alt="Syed Badi-Uz-Zaman — AI and Machine Learning" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=Building+AI-powered+applications;Machine+Learning+%2B+Predictive+Analytics;Retrieval-Augmented+Generation+(RAG);From+data+pipelines+to+deployed+products" alt="Animated introduction" />
+<a href="https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/">
+  <img width="100%" src="./assets/hero-banner.svg" alt="Syed Badi-Uz-Zaman — Full-Stack AI/ML Engineer" />
 </a>
 
 <br />
+<br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B1026?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-badiuzzaman/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedbadi.shah66@gmail.com)
-
-**📍 Islamabad, Pakistan** · **
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292d?style=for-the-badge&logo=cloudflare&logoColor=f3f4f2)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/)
+[![Resume](https://img.shields.io/badge/Download_Resume-f3f4f2?style=for-the-badge&logo=readthedocs&logoColor=24292d)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/assets/syed-badi-uz-zaman-resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292d?style=for-the-badge&logo=linkedin&logoColor=f3f4f2)](https://www.linkedin.com/in/syed-badiuzzaman/)
+[![Email](https://img.shields.io/badge/Email-f3f4f2?style=for-the-badge&logo=gmail&logoColor=24292d)](mailto:syedbadi.shah66@gmail.com)
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
-
-I am an **AI Engineer and Machine Learning Practitioner** specializing in building end-to-end, production-ready AI solutions. I bridge the gap between cutting-edge research and real-world impact by designing robust data pipelines, training predictive models, deploying scalable RAG systems, and shipping intuitive user-facing applications.
-
-- 🧠 **AI & LLMs:** Retrieval-Augmented Generation (RAG), vector search, LangChain, LlamaIndex, and transformer-based workflows.
-- 📈 **Applied ML:** Time-series feature engineering, predictive modeling, rigorous experiment tracking, and model evaluation.
-- 🛠️ **Software Engineering:** Python, FastAPI, SQL, Docker, CI/CD pipelines, and React-based interfaces.
-- 🎯 **Current Focus:** Enhancing retrieval evaluation metrics, building reliable AI applications, and optimizing production model serving.
-
----
-
-### ⚡ Technology Stack
+### Architecture & Live Engineering Flow
 
 <div align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Animated marquee with technologies including Python, PyTorch, RAG, LangChain, PostgreSQL, FastAPI, Docker, and React" />
+  <img width="100%" src="./assets/engineering-flow.svg" alt="Live Engineering Flow: Frontend, Backend, AI/RAG, Deploy and QA" />
 </div>
 
-<details>
-<summary><b>View technology stack by category</b></summary>
+I turn complex data into **production-ready AI systems** — bridging hybrid retrieval, strict security boundaries (RS256 JWT & RBAC), citation-grounded evaluation, and responsive full-stack interfaces.
 
-| Area | Technologies & approaches |
-| :-- | :-- |
-| **Languages & frontend** | Python, SQL, JavaScript (ES6+), React, HTML5, CSS3 |
-| **Data science & ML** | pandas, NumPy, scikit-learn, XGBoost, Matplotlib, feature engineering, model evaluation |
-| **Deep learning** | PyTorch, TensorFlow, Hugging Face Transformers |
-| **LLMs & retrieval** | LangChain, LlamaIndex, OpenAI SDK, RAG, FAISS, pgvector, prompt engineering |
-| **Databases** | PostgreSQL, MySQL, indexing, joins, window functions, query optimization |
-| **Backend & MLOps** | FastAPI, MLflow, Docker, GitHub Actions, AWS S3 / SageMaker |
-| **Workflow** | Git, GitHub, Jupyter, VS Code, uv |
+---
 
-</details>
-
-### 🚀 Featured work
+### Selected Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🏥 Health Care GPT
-**Patient-scoped retrieval augmented generation**
+#### `01 · 2026` — Ajaia Docs
+**Collaborative rich-text document editor**
 
-A medical-history RAG project focused on access-controlled retrieval and citation-bound summaries.
+Zero-build Vanilla JS & Quill 2 collaborative editor backed by FastAPI and SQLite.
 
-- Embedding, chunking and hybrid-retrieval pipeline
-- PostgreSQL + pgvector and FastAPI + JWT authorization
-- Retrieval and adversarial safety evaluation assets
+- 25 passing E2E API tests & ~0.9s debounced autosave
+- 3-tier RBAC sharing & 5 supported file formats (2 MB max)
+- HTML sanitization with `nh3` and containerized deployment
 
-**Stack:** Python · FastAPI · pgvector · Sentence Transformers · Gemini
+**Stack:** `Python 3.12` · `FastAPI` · `SQLite` · `Quill 2` · `nh3` · `Docker`
 
-[**View repository →**](https://github.com/SyedBadiuzzaman/health_care_gpt)
+[**View repository →**](https://github.com/SyedBadiuzzaman/ajaia-docs)
+
 </td>
 <td width="50%" valign="top">
 
-#### 📊 EQAP
-**Quantitative analytics & predictive modeling**
+#### `02 · 2025–2026` — EQAP
+**Quantitative analytics & AI prediction UI**
 
-End-to-end financial time-series modeling across multiple tickers and asset types.
+Interactive ReactJS & Vite dashboard tracking live market prices and ML forecasts.
 
-- Five years of historical market data
-- 200 technical and rolling statistical indicators
-- ML workflows, MLflow tracking and prediction APIs
-- React-based exploration and forecast dashboard
+- 3 timeframes (`1m`, `1h`, `1d`) & 7-candle AI price forecast
+- 200 technical & rolling indicators with MLflow tracking
+- Live REST + WebSockets served via Nginx & Docker
 
-**Stack:** Python · XGBoost · scikit-learn · PostgreSQL · MLflow · FastAPI · React
+**Stack:** `ReactJS` · `Tailwind CSS` · `Vite` · `WebSockets` · `FastAPI` · `XGBoost` · `Docker`
 
-[**Backend →**](https://github.com/SyedBadiuzzaman/EQAP_Backend) · [**Frontend →**](https://github.com/SyedBadiuzzaman/EQAP_FrontEnd)
+[**Frontend →**](https://github.com/SyedBadiuzzaman/EQAP_FrontEnd) · [**Backend →**](https://github.com/SyedBadiuzzaman/EQAP_Backend)
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔍 Exploratory Data Analysis
-**Data exploration & reproducible notebooks**
+#### `03 · 2026` — HGC (Health Care GPT)
+**Patient-scoped clinical RAG platform**
 
-A collection of Jupyter notebooks exploring datasets and practicing analysis workflows.
+Dockerized FastAPI clinical retrieval system with hybrid search and citation-bound summaries.
 
-**Stack:** Python · Jupyter · pandas · NumPy
+- BM25 + `pgvector` hybrid search with cross-encoder reranking
+- 1-hour RS256 JWT patient isolation & NeMo Guardrails verification
+- Deployed on AWS EC2 with retrieval & adversarial safety evals
 
-[**Explore notebooks →**](https://github.com/SyedBadiuzzaman/EDA-s)
+**Stack:** `FastAPI` · `LangChain` · `Gemini LLM` · `pgvector` · `AWS EC2` · `Docker`
+
+[**View repository →**](https://github.com/SyedBadiuzzaman/health_care_gpt)
+
 </td>
 <td width="50%" valign="top">
 
-#### ⚖️ PPC-PECA Lens
-**Source-grounded PPC and PECA reference**
+#### `04 · 2026` — PPC-PECA Lens
+**Local-first legal RAG prototype**
 
-An English-language, localhost-first app that answers questions from two supplied legal PDFs. It retrieves relevant passages and verifies quoted citations before showing source filenames and physical page numbers.
+Privacy-first legal Q&A app returning verified quotes with exact filenames and physical page numbers.
 
-- Responsive introduction and chat pages; no saved conversation history
-- Local Legal-BERT embeddings and separate PPC/PECA Chroma indexes
-- Clarification and refusal paths when a question or evidence is unsuitable
+- 30 passing automated `pytest` tests & 20-case faithfulness evaluation
+- Local Legal-BERT embeddings & separate PPC/PECA Chroma indexes
+- Zero retained conversation history & local PII blocking
 
-**Stack:** Python · FastAPI · LangGraph · ChromaDB · Sentence Transformers · OpenRouter · HTML/CSS/JavaScript
+**Stack:** `FastAPI` · `LangGraph` · `ChromaDB` · `Legal-BERT` · `OpenRouter` · `pytest`
 
-**Source limit:** The PPC copy is dated 2017; the PECA copy is labeled as a bill and has OCR errors. This is a reference prototype, not a current-law source or legal advice.
+[**View repository →**](https://github.com/SyedBadiuzzaman/PPC_PECA_Lens) · [**Architecture →**](https://github.com/SyedBadiuzzaman/PPC_PECA_Lens/blob/main/ARCHITECTURE.md)
 
-[**View repository →**](https://github.com/SyedBadiuzzaman/PPC_PECA_Lens) · [**See architecture →**](https://github.com/SyedBadiuzzaman/PPC_PECA_Lens/blob/main/ARCHITECTURE.md)
 </td>
 </tr>
 </table>
 
-### 🔬 How I build AI systems
+---
 
-```text
-Business problem → Data collection & cleaning → Feature engineering
-             → Model / RAG pipeline → Evaluation
-             → FastAPI serving → UI / deployment → Monitoring & iteration
-```
-
-### 📈 GitHub activity
+### Technical Toolkit
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SyedBadiuzzaman&show_icons=true&hide_border=true&bg_color=0B1026&title_color=22D3EE&text_color=CBD5E1&icon_color=A78BFA" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedBadiuzzaman&layout=compact&hide_border=true&bg_color=0B1026&title_color=22D3EE&text_color=CBD5E1" height="165" alt="Most used public repository languages" />
+  <img width="100%" src="./assets/skill-orbit.svg" alt="Animated orbital skill radar and proficiency breakdown" />
 </div>
 
-> **Interested in practical AI products, robust RAG systems, and end-to-end machine learning engineering.**
+<details>
+<summary><b>View full 19-technology breakdown by domain</b></summary>
+
+<br />
+
+| Domain | Avg | Technologies |
+| :-- | :--: | :-- |
+| **AI / ML** | `88%` | PyTorch (`95%`), LangChain (`92%`), Hugging Face (`91%`), RAG (`85%`), TensorFlow (`75%`) |
+| **Data** | `83%` | PostgreSQL (`90%`), NumPy (`80%`), Pandas (`80%`), Scikit-learn (`80%`) |
+| **Cloud / MLOps** | `78%` | Git / GitHub (`87%`), FastAPI (`85%`), AWS SageMaker (`80%`), AWS S3 (`75%`), Docker (`70%`), MLflow (`70%`) |
+| **Programming** | `73%` | Python (`90%`), HTML/CSS (`70%`), React (`70%`), JavaScript (`60%`) |
+
+</details>
+
+---
+
+### Education & GitHub Activity
+
+- **Quaid-i-Azam University** — *Bachelor of Science in Computer Science* (Islamabad, Pakistan · 2026)
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SyedBadiuzzaman&show_icons=true&bg_color=f3f4f2&title_color=202428&text_color=555d65&icon_color=24292d&border_color=d4d7d6&border_radius=14" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedBadiuzzaman&layout=compact&bg_color=f3f4f2&title_color=202428&text_color=555d65&border_color=d4d7d6&border_radius=14" height="165" alt="Most used public repository languages" />
+</div>
+
+<br />
 
 <div align="center">
 
-### 🤝 Let's connect
+<a href="mailto:syedbadi.shah66@gmail.com">
+  <img width="100%" src="./assets/footer-wave.svg" alt="Have a problem worth solving? Syed Badi-Uz-Zaman" />
+</a>
 
-[**Portfolio**](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/) · [**LinkedIn**](https://www.linkedin.com/in/syed-badiuzzaman/) · [**Email**](mailto:syedbadi.shah66@gmail.com) · [**GitHub**](https://github.com/SyedBadiuzzaman)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:0B1026,50:12335A,100:06B6D4" alt="Decorative footer" />
+[**Portfolio**](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/) · [**Resume**](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/assets/syed-badi-uz-zaman-resume.pdf) · [**LinkedIn**](https://www.linkedin.com/in/syed-badiuzzaman/) · [**Email**](mailto:syedbadi.shah66@gmail.com)
 
 </div>
