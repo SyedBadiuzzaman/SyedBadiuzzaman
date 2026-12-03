@@ -1,20 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-label="Live Engineering Flow - Production Systems">
   <defs>
     <pattern id="flowGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#dce2ea" stroke-opacity="0.036" stroke-width="1"/>
     </pattern>
     <linearGradient id="flowBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#040405"/>
-      <stop offset="100%" stop-color="#090a0c"/>
+      <stop offset="0%" stop-color="#030304"/>
+      <stop offset="100%" stop-color="#08090c"/>
+    </linearGradient>
+    <linearGradient id="chromeMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#d7dde6"/>
+      <stop offset="52%" stop-color="#858e9b"/>
+      <stop offset="58%" stop-color="#f7f9fc"/>
+      <stop offset="100%" stop-color="#c6ced9"/>
+    </linearGradient>
+    <linearGradient id="chromeBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#7c8592" stop-opacity="0.25"/>
+      <stop offset="68%" stop-color="#e2e7ef" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#484f59" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1bf"/>
+      <stop offset="28%" stop-color="#e5c158"/>
+      <stop offset="52%" stop-color="#9c7522"/>
+      <stop offset="64%" stop-color="#f7df94"/>
+      <stop offset="100%" stop-color="#c99d34"/>
+    </linearGradient>
+    <linearGradient id="goldBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1bf" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#9c7522" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#f7df94" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7c5b16" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="darkPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13151a"/>
+      <stop offset="100%" stop-color="#090a0d"/>
     </linearGradient>
     <linearGradient id="deployCard" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#17150f"/>
-      <stop offset="100%" stop-color="#0d0d10"/>
+      <stop offset="0%" stop-color="#1a160d"/>
+      <stop offset="100%" stop-color="#0b0b0e"/>
     </linearGradient>
     <filter id="nodeShadow" x="-10%" y="-14%" width="120%" height="136%">
-      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.65"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.7"/>
     </filter>
-    <filter id="sheenGlow" x="-80%" y="-80%" width="260%" height="260%">
+    <filter id="metalGlow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
@@ -37,99 +67,98 @@
   </style>
 
   <g clip-path="url(#flowClip)">
-    <!-- Background -->
     <rect width="1100" height="250" fill="url(#flowBg)"/>
     <rect width="1100" height="250" fill="url(#flowGrid)"/>
 
     <!-- Header Row -->
-    <text x="36" y="38" fill="#ffffff" font-size="11.5" font-weight="700" letter-spacing="1.6" class="mono">LIVE ENGINEERING FLOW</text>
-    <rect x="904" y="20" width="160" height="26" rx="13" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
-    <circle cx="921" cy="33" r="3.4" fill="#e5c158" filter="url(#sheenGlow)">
+    <text x="36" y="38" fill="url(#chromeMetal)" font-size="11.5" font-weight="700" letter-spacing="1.6" class="mono">LIVE ENGINEERING FLOW</text>
+    <rect x="904" y="20" width="160" height="26" rx="13" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1"/>
+    <circle cx="921" cy="33" r="3.4" fill="url(#goldMetal)" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
     </circle>
-    <text x="933" y="37" fill="#ffffff" font-size="11" font-weight="600" class="sans">Production Systems</text>
+    <text x="933" y="37" fill="#eef2f6" font-size="11" font-weight="600" class="sans">Production Systems</text>
 
-    <!-- Shiny White Connector Tracks -->
-    <path d="M 248 138 L 290 138" fill="none" stroke="#26282e" stroke-width="2"/>
-    <path d="M 248 138 L 290 138" fill="none" stroke="#ffffff" stroke-opacity="0.78" stroke-width="2" class="dash-flow"/>
+    <!-- Chrome & Gold Connector Tracks -->
+    <path d="M 248 138 L 290 138" fill="none" stroke="#252830" stroke-width="2"/>
+    <path d="M 248 138 L 290 138" fill="none" stroke="#d8dfe8" stroke-width="2" class="dash-flow"/>
 
-    <path d="M 520 138 L 562 138" fill="none" stroke="#26282e" stroke-width="2"/>
-    <path d="M 520 138 L 562 138" fill="none" stroke="#ffffff" stroke-opacity="0.78" stroke-width="2" class="dash-flow"/>
+    <path d="M 520 138 L 562 138" fill="none" stroke="#252830" stroke-width="2"/>
+    <path d="M 520 138 L 562 138" fill="none" stroke="#d8dfe8" stroke-width="2" class="dash-flow"/>
 
-    <path d="M 792 138 L 834 138" fill="none" stroke="#26282e" stroke-width="2"/>
-    <path d="M 792 138 L 834 138" fill="none" stroke="#e5c158" stroke-opacity="0.85" stroke-width="2" class="dash-flow"/>
+    <path d="M 792 138 L 834 138" fill="none" stroke="#252830" stroke-width="2"/>
+    <path d="M 792 138 L 834 138" fill="none" stroke="#e5c158" stroke-width="2" class="dash-flow"/>
 
-    <!-- Return feedback loop along bottom -->
-    <path d="M 949 206 L 949 224 Q 949 232 941 232 L 143 232 Q 135 232 135 224 L 135 206" fill="none" stroke="#282a30" stroke-width="1.5" stroke-dasharray="5 5"/>
-    <text x="550" y="226" text-anchor="middle" fill="#71717a" font-size="9.5" font-weight="600" letter-spacing="1.2" class="mono">CONTINUOUS EVALUATION · MONITORING · ITERATION</text>
+    <!-- Return feedback loop -->
+    <path d="M 949 206 L 949 224 Q 949 232 941 232 L 143 232 Q 135 232 135 224 L 135 206" fill="none" stroke="#30343d" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <text x="550" y="226" text-anchor="middle" fill="#828a96" font-size="9.5" font-weight="600" letter-spacing="1.2" class="mono">CONTINUOUS EVALUATION · MONITORING · ITERATION</text>
 
-    <!-- Glowing Shiny White & Gold Data Packets -->
-    <circle r="3.8" fill="#ffffff" filter="url(#sheenGlow)">
+    <!-- Specular Chrome & Gold Moving Data Packets -->
+    <circle r="3.8" fill="#ffffff" filter="url(#metalGlow)">
       <animateMotion dur="1.6s" repeatCount="indefinite" path="M 248 138 L 290 138"/>
     </circle>
-    <circle r="3.8" fill="#ffffff" filter="url(#sheenGlow)">
+    <circle r="3.8" fill="#ffffff" filter="url(#metalGlow)">
       <animateMotion dur="1.6s" begin="0.45s" repeatCount="indefinite" path="M 520 138 L 562 138"/>
     </circle>
-    <circle r="3.8" fill="#e5c158" filter="url(#sheenGlow)">
+    <circle r="3.8" fill="#f7df94" filter="url(#metalGlow)">
       <animateMotion dur="1.6s" begin="0.9s" repeatCount="indefinite" path="M 792 138 L 834 138"/>
     </circle>
-    <circle r="3.2" fill="#e5c158" filter="url(#sheenGlow)">
+    <circle r="3.2" fill="#e5c158" filter="url(#metalGlow)">
       <animateMotion dur="5.2s" repeatCount="indefinite" path="M 949 206 L 949 224 Q 949 232 941 232 L 143 232 Q 135 232 135 224 L 135 206"/>
     </circle>
 
     <!-- NODE 01: FRONTEND -->
     <g filter="url(#nodeShadow)">
-      <rect x="36" y="70" width="212" height="134" rx="16" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
+      <rect x="36" y="70" width="212" height="134" rx="16" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1.2"/>
     </g>
-    <text x="54" y="96" fill="#a1a1aa" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">01 · FRONTEND</text>
-    <circle cx="228" cy="92" r="3.5" fill="#ffffff" filter="url(#sheenGlow)">
+    <text x="54" y="96" fill="#a8b0bc" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">01 · FRONTEND</text>
+    <circle cx="228" cy="92" r="3.5" fill="url(#chromeMetal)" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="54" y="126" fill="#ffffff" font-size="16" font-weight="700" class="sans">React &amp; Vanilla SPA</text>
-    <text x="54" y="148" fill="#a1a1aa" font-size="12" class="sans">Interactive UIs, WebSockets</text>
-    <rect x="54" y="164" width="120" height="24" rx="12" fill="#08090b" stroke="#2a2c32"/>
-    <text x="114" y="180" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="600" class="mono">4 Shipped Apps</text>
+    <text x="54" y="126" fill="url(#chromeMetal)" font-size="16" font-weight="700" class="sans">React &amp; Vanilla SPA</text>
+    <text x="54" y="148" fill="#9ca4b0" font-size="12" class="sans">Interactive UIs, WebSockets</text>
+    <rect x="54" y="164" width="120" height="24" rx="12" fill="#07080a" stroke="url(#chromeBevel)" stroke-opacity="0.6"/>
+    <text x="114" y="180" text-anchor="middle" fill="#eef2f6" font-size="10.5" font-weight="600" class="mono">4 Shipped Apps</text>
 
     <!-- NODE 02: BACKEND -->
     <g filter="url(#nodeShadow)">
-      <rect x="290" y="70" width="230" height="134" rx="16" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
+      <rect x="290" y="70" width="230" height="134" rx="16" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1.2"/>
     </g>
-    <text x="308" y="96" fill="#a1a1aa" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">02 · BACKEND</text>
-    <circle cx="500" cy="92" r="3.5" fill="#ffffff" filter="url(#sheenGlow)">
+    <text x="308" y="96" fill="#a8b0bc" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">02 · BACKEND</text>
+    <circle cx="500" cy="92" r="3.5" fill="url(#chromeMetal)" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="308" y="126" fill="#ffffff" font-size="16" font-weight="700" class="sans">FastAPI + Auth</text>
-    <text x="308" y="148" fill="#a1a1aa" font-size="12" class="sans">PostgreSQL, SQLite, REST</text>
-    <rect x="308" y="164" width="176" height="24" rx="12" fill="#08090b" stroke="#2a2c32"/>
-    <text x="396" y="180" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="600" class="mono">RS256 JWT · 3-Tier RBAC</text>
+    <text x="308" y="126" fill="url(#chromeMetal)" font-size="16" font-weight="700" class="sans">FastAPI + Auth</text>
+    <text x="308" y="148" fill="#9ca4b0" font-size="12" class="sans">PostgreSQL, SQLite, REST</text>
+    <rect x="308" y="164" width="176" height="24" rx="12" fill="#07080a" stroke="url(#chromeBevel)" stroke-opacity="0.6"/>
+    <text x="396" y="180" text-anchor="middle" fill="#eef2f6" font-size="10.5" font-weight="600" class="mono">RS256 JWT · 3-Tier RBAC</text>
 
     <!-- NODE 03: AI / RAG -->
     <g filter="url(#nodeShadow)">
-      <rect x="562" y="70" width="230" height="134" rx="16" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
+      <rect x="562" y="70" width="230" height="134" rx="16" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1.2"/>
     </g>
-    <text x="580" y="96" fill="#a1a1aa" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">03 · AI / RAG</text>
-    <circle cx="772" cy="92" r="3.5" fill="#ffffff" filter="url(#sheenGlow)">
+    <text x="580" y="96" fill="#a8b0bc" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">03 · AI / RAG</text>
+    <circle cx="772" cy="92" r="3.5" fill="url(#chromeMetal)" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="580" y="126" fill="#ffffff" font-size="16" font-weight="700" class="sans">Hybrid RAG + LLM</text>
-    <text x="580" y="148" fill="#a1a1aa" font-size="12" class="sans">LangGraph, Reranking, Eval</text>
-    <rect x="580" y="164" width="194" height="24" rx="12" fill="#08090b" stroke="#2a2c32"/>
-    <text x="677" y="180" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="600" class="mono">BM25 · pgvector · Guardrails</text>
+    <text x="580" y="126" fill="url(#chromeMetal)" font-size="16" font-weight="700" class="sans">Hybrid RAG + LLM</text>
+    <text x="580" y="148" fill="#9ca4b0" font-size="12" class="sans">LangGraph, Reranking, Eval</text>
+    <rect x="580" y="164" width="194" height="24" rx="12" fill="#07080a" stroke="url(#chromeBevel)" stroke-opacity="0.6"/>
+    <text x="677" y="180" text-anchor="middle" fill="#eef2f6" font-size="10.5" font-weight="600" class="mono">BM25 · pgvector · Guardrails</text>
 
-    <!-- NODE 04: DEPLOY & QA (Gold Accent Finale) -->
+    <!-- NODE 04: DEPLOY & QA (Gold Bevel Finale) -->
     <g filter="url(#nodeShadow)">
-      <rect x="834" y="70" width="230" height="134" rx="16" fill="url(#deployCard)" stroke="#e5c158" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="834" y="70" width="230" height="134" rx="16" fill="url(#deployCard)" stroke="url(#goldBevel)" stroke-width="1.3"/>
     </g>
-    <text x="852" y="96" fill="#e5c158" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">04 · DEPLOY &amp; QA</text>
-    <circle cx="1044" cy="92" r="3.5" fill="#e5c158" filter="url(#sheenGlow)">
+    <text x="852" y="96" fill="url(#goldMetal)" font-size="10.5" font-weight="700" letter-spacing="1.2" class="mono">04 · DEPLOY &amp; QA</text>
+    <circle cx="1044" cy="92" r="3.5" fill="url(#goldMetal)" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="852" y="126" fill="#ffffff" font-size="16" font-weight="700" class="sans">Docker + AWS EC2</text>
-    <text x="852" y="148" fill="#d4d4d8" font-size="12" class="sans">Nginx, CI/CD, pytest Suites</text>
-    <rect x="852" y="164" width="174" height="24" rx="12" fill="#08090b" stroke="#e5c158" stroke-opacity="0.45"/>
-    <text x="939" y="180" text-anchor="middle" fill="#e5c158" font-size="10.5" font-weight="700" class="mono">55+ Passing E2E Tests</text>
+    <text x="852" y="148" fill="#d8dce2" font-size="12" class="sans">Nginx, CI/CD, pytest Suites</text>
+    <rect x="852" y="164" width="174" height="24" rx="12" fill="#0a0907" stroke="url(#goldBevel)" stroke-width="1"/>
+    <text x="939" y="180" text-anchor="middle" fill="#f7df94" font-size="10.5" font-weight="700" class="mono">55+ Passing E2E Tests</text>
 
-    <!-- Outer Border -->
-    <rect x="0.75" y="0.75" width="1098.5" height="248.5" rx="19.5" fill="none" stroke="#282a30" stroke-width="1.5"/>
+    <!-- Outer Chrome Bevel Frame -->
+    <rect x="0.75" y="0.75" width="1098.5" height="248.5" rx="19.5" fill="none" stroke="url(#chromeBevel)" stroke-width="1.5"/>
   </g>
 </svg>

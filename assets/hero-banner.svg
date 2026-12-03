@@ -1,62 +1,91 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-label="Syed Badi-Uz-Zaman - Full-Stack AI/ML Engineer">
   <defs>
-    <!-- Architectural 36px dark grid -->
+    <!-- Precision dark architectural grid -->
     <pattern id="archGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.042" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#dce2ea" stroke-opacity="0.038" stroke-width="1"/>
     </pattern>
 
-    <!-- Pure black base gradient -->
+    <!-- Pure obsidian black base -->
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#040405"/>
-      <stop offset="55%" stop-color="#090a0c"/>
-      <stop offset="100%" stop-color="#050507"/>
+      <stop offset="0%" stop-color="#030304"/>
+      <stop offset="50%" stop-color="#08090c"/>
+      <stop offset="100%" stop-color="#040406"/>
     </linearGradient>
 
-    <!-- Subtle top white studio sheen -->
-    <radialGradient id="whiteSheen" cx="22%" cy="0%" r="60%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.075"/>
-      <stop offset="100%" stop-color="#050506" stop-opacity="0"/>
+    <!-- Studio chrome overhead reflection -->
+    <radialGradient id="chromeStudio" cx="24%" cy="0%" r="58%">
+      <stop offset="0%" stop-color="#e5eaf0" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#8b94a0" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#040406" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Subtle gold ambient touch behind snapshot -->
-    <radialGradient id="goldSheen" cx="88%" cy="82%" r="42%">
-      <stop offset="0%" stop-color="#e5c158" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#050506" stop-opacity="0"/>
+    <!-- Subtle warm gold rim light -->
+    <radialGradient id="goldStudio" cx="88%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#e5c158" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#040406" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Shiny pure white metallic scanline -->
-    <linearGradient id="scanWhite" x1="0" y1="0" x2="1" y2="0">
+    <!-- Authentic Multi-Stop Polished Chrome (Text & Monogram) -->
+    <linearGradient id="chromeMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#d7dde6"/>
+      <stop offset="50%" stop-color="#7c8592"/>
+      <stop offset="56%" stop-color="#f7f9fc"/>
+      <stop offset="82%" stop-color="#bfc7d3"/>
+      <stop offset="100%" stop-color="#f2f5f9"/>
+    </linearGradient>
+
+    <!-- Brushed Chrome Bevel Border -->
+    <linearGradient id="chromeBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="30%" stop-color="#7c8592" stop-opacity="0.28"/>
+      <stop offset="62%" stop-color="#e2e7ef" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#484f59" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Authentic Multi-Stop Brushed 18k Gold -->
+    <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1bf"/>
+      <stop offset="26%" stop-color="#e5c158"/>
+      <stop offset="50%" stop-color="#9c7522"/>
+      <stop offset="62%" stop-color="#f7df94"/>
+      <stop offset="86%" stop-color="#c99d34"/>
+      <stop offset="100%" stop-color="#f4d67c"/>
+    </linearGradient>
+
+    <!-- Gold Bevel Border -->
+    <linearGradient id="goldBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1bf" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#9c7522" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#f7df94" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7c5b16" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Liquid Chrome & Gold Specular Sweep -->
+    <linearGradient id="chromeSweep" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.85"/>
-      <stop offset="55%" stop-color="#f5d77a" stop-opacity="0.7"/>
+      <stop offset="38%" stop-color="#c9d1dc" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="62%" stop-color="#f5d77a" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Metallic shiny white text gradient -->
-    <linearGradient id="shinyWhite" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="65%" stop-color="#f4f4f5"/>
-      <stop offset="100%" stop-color="#b4b4bc"/>
+    <!-- Recessed Dark Metallic Surface -->
+    <linearGradient id="darkPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13151a"/>
+      <stop offset="100%" stop-color="#0a0b0e"/>
     </linearGradient>
 
-    <!-- Brushed gold gradient -->
-    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f7df94"/>
-      <stop offset="50%" stop-color="#e5c158"/>
-      <stop offset="100%" stop-color="#c49a32"/>
-    </linearGradient>
-
-    <!-- Highlight card dark gradient -->
-    <linearGradient id="goldCard" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#17150f"/>
-      <stop offset="100%" stop-color="#0d0d10"/>
+    <linearGradient id="goldPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a160d"/>
+      <stop offset="100%" stop-color="#0b0b0e"/>
     </linearGradient>
 
     <filter id="cardShadow" x="-8%" y="-12%" width="116%" height="132%">
-      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.7"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.75"/>
     </filter>
 
-    <filter id="whiteGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <filter id="metalGlow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
@@ -110,132 +139,132 @@
   </style>
 
   <g clip-path="url(#outerClip)">
-    <!-- Pure Deep Black Canvas + Grid + Subtle Metallic Sheen -->
+    <!-- Obsidian Canvas + Studio Lighting + Precision Grid -->
     <rect width="1100" height="360" fill="url(#bgGrad)"/>
-    <rect width="1100" height="360" fill="url(#whiteSheen)"/>
-    <rect width="1100" height="360" fill="url(#goldSheen)"/>
+    <rect width="1100" height="360" fill="url(#chromeStudio)"/>
+    <rect width="1100" height="360" fill="url(#goldStudio)"/>
     <rect width="1100" height="360" fill="url(#archGrid)"/>
 
-    <!-- Top Navbar Strip -->
-    <rect x="0" y="0" width="1100" height="64" fill="#090a0c" fill-opacity="0.92"/>
-    <line x1="0" y1="64" x2="1100" y2="64" stroke="#222429" stroke-width="1"/>
+    <!-- Top Chrome-Trimmed Navbar -->
+    <rect x="0" y="0" width="1100" height="64" fill="#08090c" fill-opacity="0.94"/>
+    <line x1="0" y1="64" x2="1100" y2="64" stroke="url(#chromeBevel)" stroke-width="1"/>
 
-    <!-- Sleek Shiny White Light-Sweep along Navbar Border -->
-    <rect x="-340" y="63.3" width="340" height="1.5" fill="url(#scanWhite)">
-      <animate attributeName="x" from="-340" to="1100" dur="5.6s" repeatCount="indefinite"/>
+    <!-- Animated Specular Chrome Light Sweep -->
+    <rect x="-360" y="63.2" width="360" height="1.6" fill="url(#chromeSweep)">
+      <animate attributeName="x" from="-360" to="1100" dur="5.4s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- SB Monogram + Wordmark -->
-    <rect x="38" y="16" width="32" height="32" rx="9" fill="#ffffff"/>
-    <text x="54" y="37" text-anchor="middle" fill="#050506" font-size="13" font-weight="800" class="sans" letter-spacing="0.5">SB</text>
-    <text x="82" y="37" fill="#ffffff" font-size="16" font-style="italic" font-weight="600" class="serif">Syed Badi Uz Zaman</text>
+    <!-- Brushed Chrome SB Monogram Badge -->
+    <rect x="38" y="16" width="32" height="32" rx="9" fill="url(#chromeMetal)"/>
+    <text x="54" y="37" text-anchor="middle" fill="#050608" font-size="13" font-weight="800" class="sans" letter-spacing="0.5">SB</text>
+    <text x="82" y="37" fill="url(#chromeMetal)" font-size="16" font-style="italic" font-weight="600" class="serif">Syed Badi Uz Zaman</text>
 
-    <!-- Live Status Pill (top right) -->
-    <rect x="828" y="17" width="234" height="30" rx="15" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
-    <circle cx="848" cy="32" r="3.8" fill="#e5c158" filter="url(#whiteGlow)">
+    <!-- Live Status Pill (Chrome Bevel + Gold Pulse) -->
+    <rect x="828" y="17" width="234" height="30" rx="15" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1"/>
+    <circle cx="848" cy="32" r="3.8" fill="url(#goldMetal)" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <circle cx="848" cy="32" r="7" fill="none" stroke="#e5c158" stroke-opacity="0.45" stroke-width="1">
       <animate attributeName="r" values="4;9.5;4" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.65;0;0.65" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="862" y="36" fill="#ffffff" font-size="12" font-weight="600" class="sans">Building practical AI systems</text>
+    <text x="862" y="36" fill="#eef2f6" font-size="12" font-weight="600" class="sans">Building practical AI systems</text>
 
     <!-- LEFT COLUMN: Editorial Hero -->
-    <line x1="40" y1="104" x2="68" y2="104" stroke="#e5c158" stroke-width="1.6"/>
-    <text x="78" y="108" fill="#a1a1aa" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">ISLAMABAD, PAKISTAN · OPEN TO MEANINGFUL WORK</text>
+    <line x1="40" y1="104" x2="72" y2="104" stroke="url(#goldMetal)" stroke-width="1.8"/>
+    <text x="82" y="108" fill="#a8b0bc" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">ISLAMABAD, PAKISTAN · OPEN TO MEANINGFUL WORK</text>
 
-    <!-- Display Name (Shiny Pure White) -->
-    <text x="40" y="160" fill="url(#shinyWhite)" font-size="40" font-weight="800" letter-spacing="1.5" class="serif">SYED BADI-UZ-ZAMAN</text>
+    <!-- Polished Chrome Display Name -->
+    <text x="40" y="160" fill="url(#chromeMetal)" font-size="40" font-weight="800" letter-spacing="1.6" class="serif">SYED BADI-UZ-ZAMAN</text>
 
-    <!-- Role Subtitle -->
-    <text x="40" y="196" fill="#e4e4e7" font-size="20" font-weight="600" class="sans">Full-Stack AI/ML Engineer</text>
+    <!-- Brushed Gold Role Subtitle -->
+    <text x="40" y="196" fill="url(#goldMetal)" font-size="20" font-weight="600" letter-spacing="0.3" class="sans">Full-Stack AI/ML Engineer</text>
 
-    <!-- Animated Monospace Terminal Typewriter -->
-    <rect x="40" y="214" width="446" height="36" rx="10" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
+    <!-- Chrome-Beveled Terminal Typewriter -->
+    <rect x="40" y="214" width="446" height="36" rx="10" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1.1"/>
     <text x="56" y="237" fill="#e5c158" font-size="14" font-weight="700" class="mono">&gt;</text>
 
     <g class="msg-1">
-      <text x="74" y="237" fill="#ffffff" font-size="14" font-weight="600" class="mono">I build intelligent systems.</text>
-      <rect x="314" y="224" width="8" height="16" rx="1.5" fill="#ffffff" class="cursor"/>
+      <text x="74" y="237" fill="#f3f6fa" font-size="14" font-weight="600" class="mono">I build intelligent systems.</text>
+      <rect x="314" y="224" width="8" height="16" rx="1.5" fill="url(#chromeMetal)" class="cursor"/>
     </g>
     <g class="msg-2">
-      <text x="74" y="237" fill="#ffffff" font-size="14" font-weight="600" class="mono">I turn data into real impact.</text>
-      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="#e5c158" class="cursor"/>
+      <text x="74" y="237" fill="#f3f6fa" font-size="14" font-weight="600" class="mono">I turn data into real impact.</text>
+      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="url(#goldMetal)" class="cursor"/>
     </g>
     <g class="msg-3">
-      <text x="74" y="237" fill="#ffffff" font-size="14" font-weight="600" class="mono">I ship citation-grounded RAG.</text>
-      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="#ffffff" class="cursor"/>
+      <text x="74" y="237" fill="#f3f6fa" font-size="14" font-weight="600" class="mono">I ship citation-grounded RAG.</text>
+      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="url(#chromeMetal)" class="cursor"/>
     </g>
 
-    <!-- 4 Floating Focus Chips -->
+    <!-- 4 Floating Chrome-Beveled Chips -->
     <g class="float-1">
-      <rect x="40" y="274" width="166" height="32" rx="16" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
-      <circle cx="57" cy="290" r="2.8" fill="#ffffff" filter="url(#whiteGlow)"/>
-      <text x="68" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">RAG &amp; LLM Pipelines</text>
+      <rect x="40" y="274" width="166" height="32" rx="16" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1"/>
+      <circle cx="57" cy="290" r="2.8" fill="url(#chromeMetal)" filter="url(#metalGlow)"/>
+      <text x="68" y="294" fill="#eef2f6" font-size="11.5" font-weight="600" class="sans">RAG &amp; LLM Pipelines</text>
     </g>
 
     <g class="float-2">
-      <rect x="218" y="274" width="162" height="32" rx="16" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
-      <circle cx="235" cy="290" r="2.8" fill="#ffffff" filter="url(#whiteGlow)"/>
-      <text x="246" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">FastAPI + React Apps</text>
+      <rect x="218" y="274" width="162" height="32" rx="16" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1"/>
+      <circle cx="235" cy="290" r="2.8" fill="url(#chromeMetal)" filter="url(#metalGlow)"/>
+      <text x="246" y="294" fill="#eef2f6" font-size="11.5" font-weight="600" class="sans">FastAPI + React Apps</text>
     </g>
 
     <g class="float-3">
-      <rect x="392" y="274" width="148" height="32" rx="16" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
-      <circle cx="409" cy="290" r="2.8" fill="#ffffff" filter="url(#whiteGlow)"/>
-      <text x="420" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">AWS EC2 &amp; Docker</text>
+      <rect x="392" y="274" width="148" height="32" rx="16" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1"/>
+      <circle cx="409" cy="290" r="2.8" fill="url(#chromeMetal)" filter="url(#metalGlow)"/>
+      <text x="420" y="294" fill="#eef2f6" font-size="11.5" font-weight="600" class="sans">AWS EC2 &amp; Docker</text>
     </g>
 
     <g class="float-4">
-      <rect x="552" y="274" width="144" height="32" rx="16" fill="#101114" stroke="#e5c158" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="569" cy="290" r="2.8" fill="#e5c158" filter="url(#whiteGlow)"/>
-      <text x="580" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">55+ Verified Tests</text>
+      <rect x="552" y="274" width="144" height="32" rx="16" fill="url(#goldPlate)" stroke="url(#goldBevel)" stroke-width="1"/>
+      <circle cx="569" cy="290" r="2.8" fill="url(#goldMetal)" filter="url(#metalGlow)"/>
+      <text x="580" y="294" fill="#f7df94" font-size="11.5" font-weight="600" class="sans">55+ Verified Tests</text>
     </g>
 
-    <!-- RIGHT COLUMN: Production Snapshot Card -->
+    <!-- RIGHT COLUMN: Chrome-Framed Production Snapshot -->
     <g filter="url(#cardShadow)">
-      <rect x="728" y="88" width="334" height="234" rx="18" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
+      <rect x="728" y="88" width="334" height="234" rx="18" fill="url(#darkPlate)" stroke="url(#chromeBevel)" stroke-width="1.2"/>
     </g>
 
-    <text x="748" y="114" fill="#a1a1aa" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">PRODUCTION SNAPSHOT</text>
-    <rect x="976" y="100" width="68" height="20" rx="10" fill="#16171b" stroke="#e5c158" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="1010" y="114" text-anchor="middle" fill="#e5c158" font-size="10" font-weight="700" class="mono">2026</text>
-    <line x1="748" y1="128" x2="1042" y2="128" stroke="#222429" stroke-width="1"/>
+    <text x="748" y="114" fill="#b4bcc8" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">PRODUCTION SNAPSHOT</text>
+    <rect x="976" y="100" width="68" height="20" rx="10" fill="#14110b" stroke="url(#goldBevel)" stroke-width="1"/>
+    <text x="1010" y="114" text-anchor="middle" fill="#f7df94" font-size="10" font-weight="700" class="mono">2026</text>
+    <line x1="748" y1="128" x2="1042" y2="128" stroke="url(#chromeBevel)" stroke-opacity="0.45" stroke-width="1"/>
 
     <!-- Card 1 -->
-    <rect x="748" y="142" width="140" height="74" rx="12" fill="#090a0c" stroke="#222429" stroke-width="1"/>
-    <text x="762" y="172" fill="#ffffff" font-size="20" font-weight="800" class="sans">4 Shipped</text>
-    <text x="762" y="194" fill="#a1a1aa" font-size="11" font-weight="500" class="sans">Full-Stack &amp; AI Apps</text>
-    <circle cx="872" cy="158" r="3" fill="#ffffff" filter="url(#whiteGlow)">
+    <rect x="748" y="142" width="140" height="74" rx="12" fill="#08090b" stroke="url(#chromeBevel)" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="762" y="172" fill="url(#chromeMetal)" font-size="20" font-weight="800" class="sans">4 Shipped</text>
+    <text x="762" y="194" fill="#9ca4b0" font-size="11" font-weight="500" class="sans">Full-Stack &amp; AI Apps</text>
+    <circle cx="872" cy="158" r="3" fill="#e8edf4" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Card 2 -->
-    <rect x="902" y="142" width="140" height="74" rx="12" fill="#090a0c" stroke="#222429" stroke-width="1"/>
-    <text x="916" y="172" fill="#ffffff" font-size="16" font-weight="800" class="sans">RS256 + RBAC</text>
-    <text x="916" y="194" fill="#a1a1aa" font-size="11" font-weight="500" class="sans">Auth &amp; Guardrails</text>
-    <circle cx="1026" cy="158" r="3" fill="#ffffff" filter="url(#whiteGlow)">
+    <rect x="902" y="142" width="140" height="74" rx="12" fill="#08090b" stroke="url(#chromeBevel)" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="916" y="172" fill="url(#chromeMetal)" font-size="16" font-weight="800" class="sans">RS256 + RBAC</text>
+    <text x="916" y="194" fill="#9ca4b0" font-size="11" font-weight="500" class="sans">Auth &amp; Guardrails</text>
+    <circle cx="1026" cy="158" r="3" fill="#e8edf4" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0.65s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Card 3 -->
-    <rect x="748" y="228" width="140" height="74" rx="12" fill="#090a0c" stroke="#222429" stroke-width="1"/>
-    <text x="762" y="258" fill="#ffffff" font-size="18" font-weight="800" class="sans">20-Case Eval</text>
-    <text x="762" y="280" fill="#a1a1aa" font-size="11" font-weight="500" class="sans">Citation-Grounded RAG</text>
-    <circle cx="872" cy="244" r="3" fill="#ffffff" filter="url(#whiteGlow)">
+    <rect x="748" y="228" width="140" height="74" rx="12" fill="#08090b" stroke="url(#chromeBevel)" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="762" y="258" fill="url(#chromeMetal)" font-size="18" font-weight="800" class="sans">20-Case Eval</text>
+    <text x="762" y="280" fill="#9ca4b0" font-size="11" font-weight="500" class="sans">Citation-Grounded RAG</text>
+    <circle cx="872" cy="244" r="3" fill="#e8edf4" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Card 4 (Gold Highlight Card) -->
-    <rect x="902" y="228" width="140" height="74" rx="12" fill="url(#goldCard)" stroke="#e5c158" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="916" y="258" fill="url(#goldGrad)" font-size="20" font-weight="800" class="sans">55+ Passed</text>
-    <text x="916" y="280" fill="#d4d4d8" font-size="11" font-weight="500" class="sans">Automated E2E Tests</text>
-    <circle cx="1026" cy="244" r="3.2" fill="#e5c158" filter="url(#whiteGlow)">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.95s" repeatCount="indefinite"/>
+    <!-- Card 4 (Gold Bevel Highlight Card) -->
+    <rect x="902" y="228" width="140" height="74" rx="12" fill="url(#goldPlate)" stroke="url(#goldBevel)" stroke-width="1.2"/>
+    <text x="916" y="258" fill="url(#goldMetal)" font-size="20" font-weight="800" class="sans">55+ Passed</text>
+    <text x="916" y="280" fill="#d8dce2" font-size="11" font-weight="500" class="sans">Automated E2E Tests</text>
+    <circle cx="1026" cy="244" r="3.2" fill="url(#goldMetal)" filter="url(#metalGlow)">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="1.95s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Outer Crisp Border -->
-    <rect x="0.75" y="0.75" width="1098.5" height="358.5" rx="21.5" fill="none" stroke="#282a30" stroke-width="1.5"/>
+    <!-- Outer Chrome Bevel Frame -->
+    <rect x="0.75" y="0.75" width="1098.5" height="358.5" rx="21.5" fill="none" stroke="url(#chromeBevel)" stroke-width="1.5"/>
   </g>
 </svg>
