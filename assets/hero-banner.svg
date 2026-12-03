@@ -2,42 +2,62 @@
   <defs>
     <!-- Architectural 36px dark grid -->
     <pattern id="archGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
 
-    <!-- Subtle ambient radial glows -->
-    <radialGradient id="topGlow" cx="18%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#090b0f" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="rightGlow" cx="85%" cy="70%" r="48%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#090b0f" stop-opacity="0"/>
-    </radialGradient>
-
+    <!-- Pure black base gradient -->
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#080a0e"/>
-      <stop offset="55%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#090c11"/>
+      <stop offset="0%" stop-color="#040405"/>
+      <stop offset="55%" stop-color="#090a0c"/>
+      <stop offset="100%" stop-color="#050507"/>
     </linearGradient>
 
-    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <!-- Subtle top white studio sheen -->
+    <radialGradient id="whiteSheen" cx="22%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#050506" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle gold ambient touch behind snapshot -->
+    <radialGradient id="goldSheen" cx="88%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#e5c158" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050506" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Shiny pure white metallic scanline -->
+    <linearGradient id="scanWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#f5d77a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="accentCard" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#172434"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <!-- Metallic shiny white text gradient -->
+    <linearGradient id="shinyWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#b4b4bc"/>
+    </linearGradient>
+
+    <!-- Brushed gold gradient -->
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7df94"/>
+      <stop offset="50%" stop-color="#e5c158"/>
+      <stop offset="100%" stop-color="#c49a32"/>
+    </linearGradient>
+
+    <!-- Highlight card dark gradient -->
+    <linearGradient id="goldCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17150f"/>
+      <stop offset="100%" stop-color="#0d0d10"/>
     </linearGradient>
 
     <filter id="cardShadow" x="-8%" y="-12%" width="116%" height="132%">
-      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.7"/>
     </filter>
 
-    <filter id="glowDot" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="whiteGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
 
@@ -90,132 +110,132 @@
   </style>
 
   <g clip-path="url(#outerClip)">
-    <!-- Deep Obsidian Canvas + Architectural Grid + Subtle Ambient Glows -->
+    <!-- Pure Deep Black Canvas + Grid + Subtle Metallic Sheen -->
     <rect width="1100" height="360" fill="url(#bgGrad)"/>
-    <rect width="1100" height="360" fill="url(#topGlow)"/>
-    <rect width="1100" height="360" fill="url(#rightGlow)"/>
+    <rect width="1100" height="360" fill="url(#whiteSheen)"/>
+    <rect width="1100" height="360" fill="url(#goldSheen)"/>
     <rect width="1100" height="360" fill="url(#archGrid)"/>
 
     <!-- Top Navbar Strip -->
-    <rect x="0" y="0" width="1100" height="64" fill="#0d1117" fill-opacity="0.88"/>
-    <line x1="0" y1="64" x2="1100" y2="64" stroke="#262d38" stroke-width="1"/>
+    <rect x="0" y="0" width="1100" height="64" fill="#090a0c" fill-opacity="0.92"/>
+    <line x1="0" y1="64" x2="1100" y2="64" stroke="#222429" stroke-width="1"/>
 
-    <!-- Subtle Animated Cyan Scanline along Navbar Border -->
-    <rect x="-320" y="63.5" width="320" height="1.5" fill="url(#scanGrad)">
-      <animate attributeName="x" from="-320" to="1100" dur="5.8s" repeatCount="indefinite"/>
+    <!-- Sleek Shiny White Light-Sweep along Navbar Border -->
+    <rect x="-340" y="63.3" width="340" height="1.5" fill="url(#scanWhite)">
+      <animate attributeName="x" from="-340" to="1100" dur="5.6s" repeatCount="indefinite"/>
     </rect>
 
     <!-- SB Monogram + Wordmark -->
-    <rect x="38" y="16" width="32" height="32" rx="9" fill="#f3f4f6"/>
-    <text x="54" y="37" text-anchor="middle" fill="#090b0f" font-size="13" font-weight="800" class="sans" letter-spacing="0.5">SB</text>
-    <text x="82" y="37" fill="#f3f4f6" font-size="16" font-style="italic" font-weight="600" class="serif">Syed Badi Uz Zaman</text>
+    <rect x="38" y="16" width="32" height="32" rx="9" fill="#ffffff"/>
+    <text x="54" y="37" text-anchor="middle" fill="#050506" font-size="13" font-weight="800" class="sans" letter-spacing="0.5">SB</text>
+    <text x="82" y="37" fill="#ffffff" font-size="16" font-style="italic" font-weight="600" class="serif">Syed Badi Uz Zaman</text>
 
     <!-- Live Status Pill (top right) -->
-    <rect x="828" y="17" width="234" height="30" rx="15" fill="#131820" stroke="#2a3342" stroke-width="1"/>
-    <circle cx="848" cy="32" r="4" fill="#34d399" filter="url(#glowDot)">
+    <rect x="828" y="17" width="234" height="30" rx="15" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
+    <circle cx="848" cy="32" r="3.8" fill="#e5c158" filter="url(#whiteGlow)">
       <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="848" cy="32" r="7" fill="none" stroke="#34d399" stroke-opacity="0.4" stroke-width="1">
+    <circle cx="848" cy="32" r="7" fill="none" stroke="#e5c158" stroke-opacity="0.45" stroke-width="1">
       <animate attributeName="r" values="4;9.5;4" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0;0.65" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="862" y="36" fill="#e6edf3" font-size="12" font-weight="600" class="sans">Building practical AI systems</text>
+    <text x="862" y="36" fill="#ffffff" font-size="12" font-weight="600" class="sans">Building practical AI systems</text>
 
     <!-- LEFT COLUMN: Editorial Hero -->
-    <line x1="40" y1="104" x2="68" y2="104" stroke="#38bdf8" stroke-width="1.8"/>
-    <text x="78" y="108" fill="#9ca3af" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">ISLAMABAD, PAKISTAN · OPEN TO MEANINGFUL WORK</text>
+    <line x1="40" y1="104" x2="68" y2="104" stroke="#e5c158" stroke-width="1.6"/>
+    <text x="78" y="108" fill="#a1a1aa" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">ISLAMABAD, PAKISTAN · OPEN TO MEANINGFUL WORK</text>
 
-    <!-- Display Name -->
-    <text x="40" y="160" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="1.5" class="serif">SYED BADI-UZ-ZAMAN</text>
+    <!-- Display Name (Shiny Pure White) -->
+    <text x="40" y="160" fill="url(#shinyWhite)" font-size="40" font-weight="800" letter-spacing="1.5" class="serif">SYED BADI-UZ-ZAMAN</text>
 
     <!-- Role Subtitle -->
-    <text x="40" y="196" fill="#38bdf8" font-size="20" font-weight="600" class="sans">Full-Stack AI/ML Engineer</text>
+    <text x="40" y="196" fill="#e4e4e7" font-size="20" font-weight="600" class="sans">Full-Stack AI/ML Engineer</text>
 
     <!-- Animated Monospace Terminal Typewriter -->
-    <rect x="40" y="214" width="446" height="36" rx="10" fill="#12161d" stroke="#262d38" stroke-width="1.2"/>
-    <text x="56" y="237" fill="#38bdf8" font-size="14" font-weight="700" class="mono">&gt;</text>
+    <rect x="40" y="214" width="446" height="36" rx="10" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
+    <text x="56" y="237" fill="#e5c158" font-size="14" font-weight="700" class="mono">&gt;</text>
 
     <g class="msg-1">
-      <text x="74" y="237" fill="#f3f4f6" font-size="14" font-weight="600" class="mono">I build intelligent systems.</text>
-      <rect x="314" y="224" width="8" height="16" rx="1.5" fill="#38bdf8" class="cursor"/>
+      <text x="74" y="237" fill="#ffffff" font-size="14" font-weight="600" class="mono">I build intelligent systems.</text>
+      <rect x="314" y="224" width="8" height="16" rx="1.5" fill="#ffffff" class="cursor"/>
     </g>
     <g class="msg-2">
-      <text x="74" y="237" fill="#f3f4f6" font-size="14" font-weight="600" class="mono">I turn data into real impact.</text>
-      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="#f5c542" class="cursor"/>
+      <text x="74" y="237" fill="#ffffff" font-size="14" font-weight="600" class="mono">I turn data into real impact.</text>
+      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="#e5c158" class="cursor"/>
     </g>
     <g class="msg-3">
-      <text x="74" y="237" fill="#f3f4f6" font-size="14" font-weight="600" class="mono">I ship citation-grounded RAG.</text>
-      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="#34d399" class="cursor"/>
+      <text x="74" y="237" fill="#ffffff" font-size="14" font-weight="600" class="mono">I ship citation-grounded RAG.</text>
+      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="#ffffff" class="cursor"/>
     </g>
 
     <!-- 4 Floating Focus Chips -->
     <g class="float-1">
-      <rect x="40" y="274" width="166" height="32" rx="16" fill="#131820" stroke="#2a3342" stroke-width="1"/>
-      <circle cx="57" cy="290" r="3" fill="#38bdf8"/>
-      <text x="68" y="294" fill="#e6edf3" font-size="11.5" font-weight="600" class="sans">RAG &amp; LLM Pipelines</text>
+      <rect x="40" y="274" width="166" height="32" rx="16" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
+      <circle cx="57" cy="290" r="2.8" fill="#ffffff" filter="url(#whiteGlow)"/>
+      <text x="68" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">RAG &amp; LLM Pipelines</text>
     </g>
 
     <g class="float-2">
-      <rect x="218" y="274" width="162" height="32" rx="16" fill="#131820" stroke="#2a3342" stroke-width="1"/>
-      <circle cx="235" cy="290" r="3" fill="#818cf8"/>
-      <text x="246" y="294" fill="#e6edf3" font-size="11.5" font-weight="600" class="sans">FastAPI + React Apps</text>
+      <rect x="218" y="274" width="162" height="32" rx="16" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
+      <circle cx="235" cy="290" r="2.8" fill="#ffffff" filter="url(#whiteGlow)"/>
+      <text x="246" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">FastAPI + React Apps</text>
     </g>
 
     <g class="float-3">
-      <rect x="392" y="274" width="148" height="32" rx="16" fill="#131820" stroke="#2a3342" stroke-width="1"/>
-      <circle cx="409" cy="290" r="3" fill="#f5c542"/>
-      <text x="420" y="294" fill="#e6edf3" font-size="11.5" font-weight="600" class="sans">AWS EC2 &amp; Docker</text>
+      <rect x="392" y="274" width="148" height="32" rx="16" fill="#101114" stroke="#2a2c32" stroke-width="1"/>
+      <circle cx="409" cy="290" r="2.8" fill="#ffffff" filter="url(#whiteGlow)"/>
+      <text x="420" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">AWS EC2 &amp; Docker</text>
     </g>
 
     <g class="float-4">
-      <rect x="552" y="274" width="144" height="32" rx="16" fill="#131820" stroke="#2a3342" stroke-width="1"/>
-      <circle cx="569" cy="290" r="3" fill="#34d399"/>
-      <text x="580" y="294" fill="#e6edf3" font-size="11.5" font-weight="600" class="sans">55+ Verified Tests</text>
+      <rect x="552" y="274" width="144" height="32" rx="16" fill="#101114" stroke="#e5c158" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="569" cy="290" r="2.8" fill="#e5c158" filter="url(#whiteGlow)"/>
+      <text x="580" y="294" fill="#ffffff" font-size="11.5" font-weight="600" class="sans">55+ Verified Tests</text>
     </g>
 
     <!-- RIGHT COLUMN: Production Snapshot Card -->
     <g filter="url(#cardShadow)">
-      <rect x="728" y="88" width="334" height="234" rx="18" fill="#12161d" stroke="#262d38" stroke-width="1.2"/>
+      <rect x="728" y="88" width="334" height="234" rx="18" fill="#0e0f12" stroke="#282a30" stroke-width="1.2"/>
     </g>
 
-    <text x="748" y="114" fill="#9ca3af" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">PRODUCTION SNAPSHOT</text>
-    <rect x="976" y="100" width="68" height="20" rx="10" fill="#1b2432" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="1010" y="114" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700" class="mono">2026</text>
-    <line x1="748" y1="128" x2="1042" y2="128" stroke="#262d38" stroke-width="1"/>
+    <text x="748" y="114" fill="#a1a1aa" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">PRODUCTION SNAPSHOT</text>
+    <rect x="976" y="100" width="68" height="20" rx="10" fill="#16171b" stroke="#e5c158" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="1010" y="114" text-anchor="middle" fill="#e5c158" font-size="10" font-weight="700" class="mono">2026</text>
+    <line x1="748" y1="128" x2="1042" y2="128" stroke="#222429" stroke-width="1"/>
 
     <!-- Card 1 -->
-    <rect x="748" y="142" width="140" height="74" rx="12" fill="#0c1016" stroke="#222a36" stroke-width="1"/>
+    <rect x="748" y="142" width="140" height="74" rx="12" fill="#090a0c" stroke="#222429" stroke-width="1"/>
     <text x="762" y="172" fill="#ffffff" font-size="20" font-weight="800" class="sans">4 Shipped</text>
-    <text x="762" y="194" fill="#9ca3af" font-size="11" font-weight="500" class="sans">Full-Stack &amp; AI Apps</text>
-    <circle cx="872" cy="158" r="3.5" fill="#38bdf8" filter="url(#glowDot)">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/>
+    <text x="762" y="194" fill="#a1a1aa" font-size="11" font-weight="500" class="sans">Full-Stack &amp; AI Apps</text>
+    <circle cx="872" cy="158" r="3" fill="#ffffff" filter="url(#whiteGlow)">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Card 2 -->
-    <rect x="902" y="142" width="140" height="74" rx="12" fill="#0c1016" stroke="#222a36" stroke-width="1"/>
+    <rect x="902" y="142" width="140" height="74" rx="12" fill="#090a0c" stroke="#222429" stroke-width="1"/>
     <text x="916" y="172" fill="#ffffff" font-size="16" font-weight="800" class="sans">RS256 + RBAC</text>
-    <text x="916" y="194" fill="#9ca3af" font-size="11" font-weight="500" class="sans">Auth &amp; Guardrails</text>
-    <circle cx="1026" cy="158" r="3.5" fill="#818cf8" filter="url(#glowDot)">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+    <text x="916" y="194" fill="#a1a1aa" font-size="11" font-weight="500" class="sans">Auth &amp; Guardrails</text>
+    <circle cx="1026" cy="158" r="3" fill="#ffffff" filter="url(#whiteGlow)">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0.65s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Card 3 -->
-    <rect x="748" y="228" width="140" height="74" rx="12" fill="#0c1016" stroke="#222a36" stroke-width="1"/>
+    <rect x="748" y="228" width="140" height="74" rx="12" fill="#090a0c" stroke="#222429" stroke-width="1"/>
     <text x="762" y="258" fill="#ffffff" font-size="18" font-weight="800" class="sans">20-Case Eval</text>
-    <text x="762" y="280" fill="#9ca3af" font-size="11" font-weight="500" class="sans">Citation-Grounded RAG</text>
-    <circle cx="872" cy="244" r="3.5" fill="#34d399" filter="url(#glowDot)">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+    <text x="762" y="280" fill="#a1a1aa" font-size="11" font-weight="500" class="sans">Citation-Grounded RAG</text>
+    <circle cx="872" cy="244" r="3" fill="#ffffff" filter="url(#whiteGlow)">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Card 4 (Highlighted Dark Accent) -->
-    <rect x="902" y="228" width="140" height="74" rx="12" fill="url(#accentCard)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
-    <text x="916" y="258" fill="#f5c542" font-size="20" font-weight="800" class="sans">55+ Passed</text>
-    <text x="916" y="280" fill="#cbd5e1" font-size="11" font-weight="500" class="sans">Automated E2E Tests</text>
-    <circle cx="1026" cy="244" r="3.5" fill="#f5c542" filter="url(#glowDot)">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
+    <!-- Card 4 (Gold Highlight Card) -->
+    <rect x="902" y="228" width="140" height="74" rx="12" fill="url(#goldCard)" stroke="#e5c158" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="916" y="258" fill="url(#goldGrad)" font-size="20" font-weight="800" class="sans">55+ Passed</text>
+    <text x="916" y="280" fill="#d4d4d8" font-size="11" font-weight="500" class="sans">Automated E2E Tests</text>
+    <circle cx="1026" cy="244" r="3.2" fill="#e5c158" filter="url(#whiteGlow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" begin="1.95s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Outer Crisp Border -->
-    <rect x="0.75" y="0.75" width="1098.5" height="358.5" rx="21.5" fill="none" stroke="#262d38" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1098.5" height="358.5" rx="21.5" fill="none" stroke="#282a30" stroke-width="1.5"/>
   </g>
 </svg>
