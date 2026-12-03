@@ -7,10 +7,10 @@
 <br />
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292d?style=for-the-badge&logo=cloudflare&logoColor=f3f4f2)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/)
-[![Resume](https://img.shields.io/badge/Download_Resume-f3f4f2?style=for-the-badge&logo=readthedocs&logoColor=24292d)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/assets/syed-badi-uz-zaman-resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292d?style=for-the-badge&logo=linkedin&logoColor=f3f4f2)](https://www.linkedin.com/in/syed-badiuzzaman/)
-[![Email](https://img.shields.io/badge/Email-f3f4f2?style=for-the-badge&logo=gmail&logoColor=24292d)](mailto:syedbadi.shah66@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=cloudflare&logoColor=38bdf8)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/)
+[![Resume](https://img.shields.io/badge/Download_Resume-12161d?style=for-the-badge&logo=readthedocs&logoColor=f5c542)](https://syed-badi-uz-zaman-shah.syedbadi-shah66.workers.dev/assets/syed-badi-uz-zaman-resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=818cf8)](https://www.linkedin.com/in/syed-badiuzzaman/)
+[![Email](https://img.shields.io/badge/Email-12161d?style=for-the-badge&logo=gmail&logoColor=34d399)](mailto:syedbadi.shah66@gmail.com)
 
 </div>
 
@@ -128,8 +128,8 @@ Privacy-first legal Q&A app returning verified quotes with exact filenames and p
 - **Quaid-i-Azam University** — *Bachelor of Science in Computer Science* (Islamabad, Pakistan · 2026)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SyedBadiuzzaman&show_icons=true&bg_color=f3f4f2&title_color=202428&text_color=555d65&icon_color=24292d&border_color=d4d7d6&border_radius=14" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedBadiuzzaman&layout=compact&bg_color=f3f4f2&title_color=202428&text_color=555d65&border_color=d4d7d6&border_radius=14" height="165" alt="Most used public repository languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SyedBadiuzzaman&show_icons=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&icon_color=f5c542&border_color=262d38&border_radius=14" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedBadiuzzaman&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&border_color=262d38&border_radius=14" height="165" alt="Most used public repository languages" />
 </div>
 
 <br />
