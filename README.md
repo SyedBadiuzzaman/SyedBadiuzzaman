@@ -128,8 +128,8 @@ Privacy-first legal Q&A app returning verified quotes with exact filenames and p
 - **Quaid-i-Azam University** — *Bachelor of Science in Computer Science* (Islamabad, Pakistan · 2026)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SyedBadiuzzaman&show_icons=true&bg_color=08090c&title_color=eef2f6&text_color=c6ced9&icon_color=e5c158&border_color=3a3f47&border_radius=14" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedBadiuzzaman&layout=compact&bg_color=08090c&title_color=eef2f6&text_color=c6ced9&border_color=3a3f47&border_radius=14" height="165" alt="Most used public repository languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=SyedBadiuzzaman&show_icons=true&bg_color=08090c&title_color=eef2f6&text_color=c6ced9&icon_color=e5c158&border_color=3a3f47&border_radius=14" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SyedBadiuzzaman&layout=compact&bg_color=08090c&title_color=eef2f6&text_color=c6ced9&border_color=3a3f47&border_radius=14" height="165" alt="Most used public repository languages" />
 </div>
 
 <br />

@@ -193,8 +193,8 @@
       <rect x="322" y="224" width="8" height="16" rx="1.5" fill="url(#goldMetal)" class="cursor"/>
     </g>
     <g class="msg-3">
-      <text x="74" y="237" fill="#f3f6fa" font-size="14" font-weight="600" class="mono">I ship citation-grounded RAG.</text>
-      <rect x="322" y="224" width="8" height="16" rx="1.5" fill="url(#chromeMetal)" class="cursor"/>
+      <text x="74" y="237" fill="#f3f6fa" font-size="14" font-weight="600" class="mono">I build citation-grounded RAG.</text>
+      <rect x="330" y="224" width="8" height="16" rx="1.5" fill="url(#chromeMetal)" class="cursor"/>
     </g>
 
     <!-- 4 Floating Chrome-Beveled Chips -->
@@ -234,7 +234,7 @@
 
     <!-- Card 1 -->
     <rect x="748" y="142" width="140" height="74" rx="12" fill="#08090b" stroke="url(#chromeBevel)" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="762" y="172" fill="url(#chromeMetal)" font-size="20" font-weight="800" class="sans">4 Shipped</text>
+    <text x="762" y="172" fill="url(#chromeMetal)" font-size="20" font-weight="800" class="sans">4 Projects</text>
     <text x="762" y="194" fill="#9ca4b0" font-size="11" font-weight="500" class="sans">Full-Stack &amp; AI Apps</text>
     <circle cx="872" cy="158" r="3" fill="#e8edf4" filter="url(#metalGlow)">
       <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" repeatCount="indefinite"/>

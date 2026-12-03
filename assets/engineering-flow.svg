@@ -117,7 +117,7 @@
     <text x="54" y="126" fill="url(#chromeMetal)" font-size="16" font-weight="700" class="sans">React &amp; Vanilla SPA</text>
     <text x="54" y="148" fill="#9ca4b0" font-size="12" class="sans">Interactive UIs, WebSockets</text>
     <rect x="54" y="164" width="120" height="24" rx="12" fill="#07080a" stroke="url(#chromeBevel)" stroke-opacity="0.6"/>
-    <text x="114" y="180" text-anchor="middle" fill="#eef2f6" font-size="10.5" font-weight="600" class="mono">4 Shipped Apps</text>
+    <text x="114" y="180" text-anchor="middle" fill="#eef2f6" font-size="10.5" font-weight="600" class="mono">4 Built Apps</text>
 
     <!-- NODE 02: BACKEND -->
     <g filter="url(#nodeShadow)">
